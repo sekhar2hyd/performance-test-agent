@@ -1,0 +1,20 @@
+{
+  "name": "performance-test-agent",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node starbucks-perf.js --no-ai",
+    "test:workflow": "node run-workflow.js",
+    "test:interactive": "node run-workflow.js --interactive --no-ai",
+    "test:single": "node starbucks-perf.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.78.0",
+    "playwright": "^1.58.2"
+  }
+}
